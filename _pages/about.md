@@ -9,7 +9,7 @@ Merhaba! Ciao! I’m Berkem, an engineer and researcher working at the intersect
 
 As a child, I loved exploring nature and was endlessly curious about how systems work. As this urge to understand grew, it sparked a drive to develop those very systems for the benefit of humanity. My engagement with robotics, biological systems, and health-focused engineering at large has shaped the person I am today.
 
-Currently, I work as a **Systems Engineer** at [**ASELSAN**](https://www.aselsan.com/en) in Ankara, Turkey, focusing on the development of [medical devices](https://www.aselsan.com/en/defence/product/heartline-pro).
+Currently, I work as a **Systems Engineer** at [**ASELSAN**](https://www.aselsan.com/en) in Ankara, Türkiye, focusing on the development of [medical devices](https://www.aselsan.com/en/defence/product/heartline-pro).
 
 Previously, I was a **Research Fellow** at the [Wearable Robotics Laboratory](https://www.santannapisa.it/en/institute/biorobotics/wearable-robotics-laboratory) within the **Sant’Anna Biorobotics Institute** in Pisa, Italy, where I developed real-time heart rate-based control algorithms for lower-limb exoskeletons in rehabilitation and resistance training.
 
